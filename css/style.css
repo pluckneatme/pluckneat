@@ -134,6 +134,18 @@ button, input, textarea, select { font: inherit; }
 .footer-links a { display:block; color:rgba(255,255,255,.78); padding:5px 0; font-size:14px; }
 .footer-bottom { border-top:1px solid rgba(255,255,255,.10); min-height:62px; display:flex; align-items:center; justify-content:space-between; color:rgba(255,255,255,.58); font-size:13px; }
 
+.registration-section { padding-top: 40px; }
+.registration-heading { margin-bottom: 20px; text-align: center; }
+.registration-heading h2 { margin: 8px 0 0; font-size: 26px; }
+.registration-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.registration-logo { min-height: 136px; display: grid; place-items: center; gap: 8px; padding: 16px; border: 1px solid var(--border); border-radius: 5px; background: #fff; }
+.registration-logo img { width: 100%; max-width: 140px; height: 82px; object-fit: contain; }
+.registration-logo span { color: var(--green); font-size: 12px; font-weight: 800; }
+@media (max-width: 760px) {
+  .registration-section { padding-top: 28px; }
+  .registration-strip { grid-template-columns: repeat(2, 1fr); }
+}
+
 .page-hero { min-height:330px; display:flex; align-items:center; background:var(--green-dark); color:#fff; position:relative; overflow:hidden; }
 .page-hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(11,67,28,.94),rgba(11,67,28,.55)), var(--hero-bg) center/cover; }
 .page-hero .container { position:relative; z-index:2; }

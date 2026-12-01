@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#edf6e9"/>
+  <ellipse cx="400" cy="510" rx="260" ry="38" fill="#cfddca"/>
+  <path d="M230 155h340l-35 330H265z" fill="#fffdf5" stroke="#d6ccb1" stroke-width="10"/>
+  <rect x="230" y="155" width="340" height="95" rx="18" fill="#174b32"/>
+  <text x="400" y="195" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#fff">DESICCATED</text>
+  <text x="400" y="228" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#fff">COCONUT</text>
+  <ellipse cx="400" cy="405" rx="145" ry="72" fill="#fff"/>
+  <ellipse cx="400" cy="390" rx="125" ry="58" fill="#f7f3df"/>
+  <g fill="#ddd4b7">
+    <circle cx="330" cy="380" r="14"/><circle cx="365" cy="365" r="12"/><circle cx="405" cy="378" r="16"/>
+    <circle cx="445" cy="362" r="12"/><circle cx="475" cy="390" r="15"/><circle cx="350" cy="410" r="13"/>
+    <circle cx="390" cy="405" r="14"/><circle cx="430" cy="418" r="12"/><circle cx="465" cy="420" r="13"/>
+  </g>
+</svg>

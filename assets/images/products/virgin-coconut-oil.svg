@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#eaf3e7"/>
+  <ellipse cx="400" cy="535" rx="190" ry="32" fill="#cadcca"/>
+  <path d="M320 150h160l20 82v260c0 22-18 40-40 40H340c-22 0-40-18-40-40V232z" fill="#f7f8f1" stroke="#bfcbb8" stroke-width="10"/>
+  <rect x="345" y="95" width="110" height="75" rx="12" fill="#174b32"/>
+  <rect x="315" y="290" width="170" height="180" rx="10" fill="#174b32"/>
+  <text x="400" y="340" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#fff">VIRGIN</text>
+  <text x="400" y="378" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#fff">COCONUT OIL</text>
+  <circle cx="400" cy="430" r="24" fill="#76aa43"/>
+</svg>
